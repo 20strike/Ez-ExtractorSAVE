@@ -1,4 +1,4 @@
-# Ez-Extractor
+# Ez-Extractor 1
 Easily and Rapidly extract any .zip or .rar file in less than 10 minutes depending on the file size.
 
 ## ZIP EXTRACTOR
